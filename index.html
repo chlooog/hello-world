@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple Hello World static site published with GitHub Pages.">
+  <title>Hello, World! · GitHub Pages</title>
+  <style>
+    :root {
+      --bg-1: #0f172a;
+      --bg-2: #1e293b;
+      --card: rgba(255, 255, 255, 0.08);
+      --border: rgba(255, 255, 255, 0.16);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #38bdf8;
+      --accent-2: #a78bfa;
+    }
+    * { box-sizing: border-box; }
+    html { height: 100%; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      color: var(--text);
+      font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+      background:
+        radial-gradient(circle at 15% 20%, #1d4ed8 0%, transparent 45%),
+        radial-gradient(circle at 85% 80%, #7c3aed 0%, transparent 45%),
+        linear-gradient(135deg, var(--bg-1), var(--bg-2));
+      background-attachment: fixed;
+    }
+    main {
+      width: min(640px, 100%);
+      text-align: center;
+      padding: clamp(32px, 7vw, 64px) clamp(24px, 6vw, 56px);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      background: var(--card);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      animation: fade-up 0.8s ease both;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--muted);
+      font-size: 0.85rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .badge .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 12px var(--accent);
+    }
+    h1 {
+      margin: 24px 0 8px;
+      font-size: clamp(2.5rem, 9vw, 4.5rem);
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      background: linear-gradient(90deg, var(--accent), #f0abfc, var(--accent-2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    p {
+      margin: 0 auto;
+      max-width: 44ch;
+      color: var(--muted);
+      font-size: clamp(1rem, 2.5vw, 1.125rem);
+      line-height: 1.8;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 32px;
+    }
+    a.button {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 12px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform 0.2s ease;
+    }
+    a.button:hover { transform: translateY(-2px); }
+    a.primary {
+      color: #0f172a;
+      background: linear-gradient(135deg, var(--accent), #bae6fd);
+    }
+    a.ghost {
+      color: var(--text);
+      border: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.04);
+    }
+    a.button:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+    footer {
+      margin-top: 28px;
+      color: #94a3b8;
+      font-size: 0.875rem;
+    }
+    @keyframes fade-up {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      main { animation: none; }
+      a.button { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge"><span class="dot" aria-hidden="true"></span> GitHub Pages</span>
+    <h1>Hello, World!</h1>
+    <p>你好，世界！这是我用 GitHub Pages 发布的第一个静态页面，由一份 HTML 和 CSS 构建，无需任何后端。</p>
+    <div class="actions">
+      <a class="button primary" href="https://github.com/chlooog/hello-world" target="_blank" rel="noopener noreferrer">查看源代码</a>
+      <a class="button ghost" href="https://docs.github.com/pages" target="_blank" rel="noopener noreferrer">GitHub Pages 文档</a>
+    </div>
+    <footer>Made with HTML &amp; CSS · Hosted on GitHub Pages</footer>
+  </main>
+</body>
+</html>
